@@ -4,7 +4,7 @@
 
 ![banner](./img/banner.png)
 
-## 2a API da Fatec São José dos Campos - Prof° Jessen Vidal 
+## 2ª API da Fatec São José dos Campos - Prof° Jessen Vidal 
 
 <p align="center">
     <a href="#about">📖 Sobre</a>  &nbsp |&nbsp &nbsp 
